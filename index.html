@@ -1,0 +1,187 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Little Explorers</title>
+<meta name="claude:search" content="موقع تعليمي تفاعلي للأطفال من 3 إلى 6 سنوات باللغة العربية. يضم ألعاب حروف وألوان وعد ومطابقة، وقصصاً مصورة وأنشطة يومية. تصميم ملون ومرح يشبه منصات تعليم الأطفال.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<div id="app" dir="rtl" lang="ar">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="nav-in">
+      <a class="logo" href="#home" aria-label="Little Explorers، الصفحة الرئيسية">
+        <span class="logo-mark" aria-hidden="true">🧭</span>
+        <span>المستكشفون الصغار<small>LITTLE EXPLORERS</small></span>
+      </a>
+      <nav aria-label="القائمة الرئيسية" style="margin-inline-start:auto">
+        <ul class="menu" id="menu">
+          <li><a href="#home" data-s="home">الرئيسية</a></li>
+          <li><a href="#learn" data-s="learn">تعلّم</a></li>
+          <li><a href="#games" data-s="games">الألعاب</a></li>
+          <li><a href="#stories" data-s="stories">القصص</a></li>
+          <li><a href="#activities" data-s="activities">الأنشطة</a></li>
+          <li class="mob-login"><button class="btn btn-y" type="button" data-login>تسجيل الدخول</button></li>
+        </ul>
+      </nav>
+      <span class="hello" id="hello" hidden></span>
+      <button class="btn btn-y btn-sm" id="loginBtn" type="button" data-login>تسجيل الدخول</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="فتح القائمة"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h1">هيا نكتشف <em>العالم</em> ونتعلّم معاً!</h1>
+      <p class="lead">حروف وألوان وأرقام وحيوانات وقصص جميلة تنتظرك. العب وتعلّم واجمع النجوم في كل مغامرة.</p>
+      <div class="hero-btns">
+        <a class="btn btn-p" href="#games" id="startBtn">ابدأ المغامرة 🚀</a>
+        <button class="btn btn-w" type="button" id="surpriseBtn">مفاجأة اليوم 🎁</button>
+      </div>
+      <ul class="badges" aria-label="مميزات الموقع">
+        <li>للأعمار ٣–٦ سنوات</li><li>بدون إعلانات</li><li>تعلّم باللعب</li>
+      </ul>
+    </div>
+    <div class="scene" aria-hidden="false">
+      <span class="say" id="say">مرحباً! أنا سامي 👋</span>
+      <svg viewBox="0 0 500 475" role="img" aria-label="رسم لطفل مستكشف يرتدي قبعة ويحمل عدسة مكبّرة">
+        <circle cx="415" cy="80" r="62" fill="#FFE27A" opacity=".55"/>
+        <circle cx="415" cy="80" r="40" fill="#FFC933"/>
+        <g class="float" fill="#fff"><ellipse cx="95" cy="70" rx="50" ry="22"/><ellipse cx="130" cy="58" rx="32" ry="20"/></g>
+        <g class="float d2" fill="#fff"><ellipse cx="350" cy="165" rx="42" ry="17"/><ellipse cx="376" cy="155" rx="26" ry="15"/></g>
+        <g class="float d3"><ellipse cx="70" cy="190" rx="22" ry="28" fill="#FF8A3D"/><path d="M70 218 Q60 250 70 270" stroke="#5B5078" stroke-width="3" fill="none"/></g>
+        <text class="float d2" x="400" y="250" font-size="40">🦋</text>
+        <text class="float" x="40" y="320" font-size="30">⭐</text>
+        <text class="float d3" x="440" y="340" font-size="30">⭐</text>
+        <path d="M0 385 Q120 300 250 360 T500 335 V475 H0Z" fill="#7BE0BC"/>
+        <ellipse cx="250" cy="475" rx="340" ry="75" fill="#3FCB9B"/>
+        <g id="child" class="child-hit" role="button" tabindex="0" aria-label="اضغط على سامي ليتحدث">
+          <rect x="283" y="268" width="40" height="76" rx="16" fill="#FFC933"/>
+          <rect x="218" y="360" width="26" height="70" rx="12" fill="#3B2A7A"/><rect x="256" y="360" width="26" height="70" rx="12" fill="#3B2A7A"/>
+          <ellipse cx="228" cy="434" rx="26" ry="12" fill="#FF8A3D"/><ellipse cx="270" cy="434" rx="26" ry="12" fill="#FF8A3D"/>
+          <rect x="202" y="255" width="96" height="116" rx="38" fill="#6C3FD1"/>
+          <path d="M212 290 L162 252" stroke="#F7C59F" stroke-width="18" stroke-linecap="round"/>
+          <path d="M288 290 L332 325" stroke="#F7C59F" stroke-width="18" stroke-linecap="round"/>
+          <line x1="164" y1="244" x2="140" y2="222" stroke="#8A5A2B" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="112" cy="196" r="38" fill="#D9EFFE" fill-opacity=".7" stroke="#FF8A3D" stroke-width="9"/>
+          <circle cx="250" cy="205" r="56" fill="#F7C59F"/>
+          <path d="M194 205 Q194 146 250 146 Q306 146 306 205 Q282 176 250 176 Q218 176 194 205Z" fill="#4A2C1A"/>
+          <ellipse cx="250" cy="152" rx="86" ry="16" fill="#E9A23B"/>
+          <path d="M200 152 Q205 98 250 96 Q295 98 300 152Z" fill="#F2B84B"/>
+          <rect x="202" y="136" width="96" height="12" fill="#6C3FD1"/>
+          <circle cx="229" cy="208" r="6" fill="#2B1F4A"/><circle cx="271" cy="208" r="6" fill="#2B1F4A"/>
+          <circle cx="212" cy="228" r="9" fill="#FFB4A2" opacity=".75"/><circle cx="288" cy="228" r="9" fill="#FFB4A2" opacity=".75"/>
+          <path d="M232 230 Q250 248 268 230" stroke="#2B1F4A" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="learn" aria-labelledby="learn-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="learn-h">ماذا نتعلّم اليوم؟</h2><p>اختر عالماً وابدأ الاستكشاف. اضغط على أي بطاقة بداخله لتسمع الكلمة.</p></div>
+    <div class="grid3">
+      <article class="cat c-p"><div class="cat-ill" aria-hidden="true">أ</div><h3>الحروف العربية</h3><p>تعرّف على الحروف وكلمات تبدأ بها.</p><button class="btn btn-p" type="button" data-cat="letters">استكشف</button></article>
+      <article class="cat c-y"><div class="cat-ill" aria-hidden="true">١٢٣</div><h3>الأرقام والحساب</h3><p>عدّ الأشياء وتعرّف على الأرقام من ١ إلى ١٠.</p><button class="btn btn-y" type="button" data-cat="numbers">استكشف</button></article>
+      <article class="cat c-o"><div class="cat-ill" aria-hidden="true">🎨</div><h3>الألوان والأشكال</h3><p>ألوان قوس قزح وأشكال نراها حولنا.</p><button class="btn btn-o" type="button" data-cat="colors">استكشف</button></article>
+      <article class="cat c-m"><div class="cat-ill" aria-hidden="true">🦁</div><h3>الحيوانات والطبيعة</h3><p>من الغابة إلى المزرعة، تعرّف على الأصدقاء.</p><button class="btn btn-m" type="button" data-cat="animals">استكشف</button></article>
+      <article class="cat c-s"><div class="cat-ill" aria-hidden="true">🔬</div><h3>العلوم والاكتشاف</h3><p>الشمس والمطر والنباتات وأسرار حولنا.</p><button class="btn btn-s" type="button" data-cat="science">استكشف</button></article>
+      <article class="cat c-p"><div class="cat-ill" aria-hidden="true" style="direction:ltr">ABC</div><h3>اللغة الإنجليزية</h3><p>كلمات إنجليزية بسيطة مع صورها.</p><button class="btn btn-p" type="button" data-cat="english">استكشف</button></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="games" aria-labelledby="games-h">
+  <div class="wrap">
+    <div class="band" style="padding:40px 16px">
+      <div class="sec-head"><h2 id="games-h">وقت اللعب!</h2><p>اختر لعبة، أجب عن ٥ أسئلة، واجمع النجوم.</p></div>
+      <div class="game-box" style="max-width:760px;margin-inline:auto">
+        <div class="tabs" role="tablist" aria-label="اختر لعبة" id="gameTabs">
+          <button class="tab" role="tab" type="button" data-g="letters" aria-selected="true">🔤 الحروف</button>
+          <button class="tab" role="tab" type="button" data-g="shapes" aria-selected="false">🔷 الأشكال</button>
+          <button class="tab" role="tab" type="button" data-g="colors" aria-selected="false">🌈 الألوان</button>
+          <button class="tab" role="tab" type="button" data-g="count" aria-selected="false">🔢 العد</button>
+        </div>
+        <div class="stage" id="stage" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="stories" aria-labelledby="st-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="st-h">قصص مصوّرة</h2><p>اقرأ مع ماما وبابا، أو اضغط زر الاستماع.</p></div>
+    <div class="grid3">
+      <article class="story"><div class="story-img" style="background:var(--yellow-l)" aria-hidden="true">🐰🥕</div>
+        <div class="story-body"><span class="tag">المشاركة</span><h3>الأرنب والجزرة الكبيرة</h3><p>وجد الأرنب جزرة ضخمة في الحديقة. ماذا سيفعل بها؟</p>
+        <button class="btn btn-y" type="button" data-story="rabbit">اقرأ القصة</button></div></article>
+      <article class="story"><div class="story-img" style="background:var(--sky-l)" aria-hidden="true">🌟🚀</div>
+        <div class="story-body"><span class="tag">الخيال</span><h3>رحلة النجمة الصغيرة</h3><p>نجمة صغيرة تبحث عن بيتها بين الكواكب في السماء.</p>
+        <button class="btn btn-s" type="button" data-story="star">اقرأ القصة</button></div></article>
+      <article class="story"><div class="story-img" style="background:var(--mint-l)" aria-hidden="true">🐢🌿</div>
+        <div class="story-body"><span class="tag">الصبر</span><h3>السلحفاة التي لا تستعجل</h3><p>تمشي ببطء لكنها تصل دائماً. فما سرّها؟</p>
+        <button class="btn btn-m" type="button" data-story="turtle">اقرأ القصة</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="activities" aria-labelledby="ac-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ac-h">أنشطة اليوم</h2><p>أربعة أنشطة قصيرة تنمّي الحركة والتركيز والخيال واللغة.</p></div>
+    <div class="grid2">
+      <article class="act"><div class="act-ic" style="background:var(--orange-l)" aria-hidden="true">🤸</div><div><h3>المهارات الحركية</h3><p>تمارين حركة مرحة نقلّدها معاً، لمدة دقيقة.</p><button class="btn btn-o btn-sm" type="button" data-act="move">ابدأ الحركة</button></div></article>
+      <article class="act"><div class="act-ic" style="background:var(--sky-l)" aria-hidden="true">🔎</div><div><h3>التركيز والانتباه</h3><p>ابحث عن الصورة المختلفة بين الصور المتشابهة.</p><button class="btn btn-s btn-sm" type="button" data-act="focus">ابدأ البحث</button></div></article>
+      <article class="act"><div class="act-ic" style="background:var(--yellow-l)" aria-hidden="true">🖍️</div><div><h3>الإبداع والخيال</h3><p>لوحة رسم بألوان زاهية، ارسم ما تتخيّله.</p><button class="btn btn-y btn-sm" type="button" data-act="draw">ابدأ الرسم</button></div></article>
+      <article class="act"><div class="act-ic" style="background:var(--mint-l)" aria-hidden="true">🗣️</div><div><h3>المهارات اللغوية</h3><p>كلمة جديدة كل مرة، استمع وكرّر خلف الصوت.</p><button class="btn btn-m btn-sm" type="button" data-act="word">كلمة جديدة</button></div></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="lp" id="lettersPage" hidden aria-labelledby="lp-h">
+  <div class="wrap">
+    <div class="lp-top">
+      <a class="btn btn-w btn-sm" href="#home" id="lpBack">→ الرئيسية</a>
+      <h1 id="lp-h">عالم الحروف العربية</h1>
+      <span class="pill hello" id="lpStars"></span>
+    </div>
+    <p class="lp-lead">٢٨ حرفاً تنتظرك. تعلّم شكل كل حرف واسمه، ثم العب وتدرّب وتتبّع الحرف بإصبعك.</p>
+    <div class="tabs" role="tablist" aria-label="أنشطة الحروف" id="lpTabs">
+      <button class="tab" role="tab" type="button" data-t="learn" aria-selected="true">🔤 تعلّم الحروف</button>
+      <button class="tab" role="tab" type="button" data-t="listen" aria-selected="false">👂 استمع واختر</button>
+      <button class="tab" role="tab" type="button" data-t="pic" aria-selected="false">🖼️ صورة وحرف</button>
+      <button class="tab" role="tab" type="button" data-t="missing" aria-selected="false">🧩 الحرف الناقص</button>
+      <button class="tab" role="tab" type="button" data-t="find" aria-selected="false">🔎 ابحث عن الحرف</button>
+      <button class="tab" role="tab" type="button" data-t="trace" aria-selected="false">✍️ تتبّع الحرف</button>
+      <button class="tab" role="tab" type="button" data-t="memory" aria-selected="false">🃏 ذاكرة الحروف</button>
+    </div>
+    <div class="lp-stage" id="lpStage" aria-live="polite"></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>المستكشفون الصغار · Little Explorers</h3><p>منصة تعليمية عربية للأطفال من ٣ إلى ٦ سنوات. نتعلّم بالألعاب والقصص والأنشطة القصيرة، وبدون إعلانات.</p></div>
+      <div><h3>روابط الموقع</h3><ul>
+        <li><a href="#home">الرئيسية</a></li><li><a href="#learn">تعلّم</a></li><li><a href="#games">الألعاب</a></li><li><a href="#stories">القصص</a></li><li><a href="#activities">الأنشطة</a></li></ul></div>
+      <div><h3>للأهل</h3><ul>
+        <li><button class="btn btn-y btn-sm" type="button" id="parentBtn">نصائح للأهل</button></li>
+        <li><a href="#home" id="toTop">العودة إلى الأعلى ↑</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© ٢٠٢٦ المستكشفون الصغار</span><span>صُنع بحب للأطفال</span></div>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <div class="m-head"><h2 id="mTitle"></h2><button class="x" type="button" id="mClose" aria-label="إغلاق">✕</button></div>
+  <div class="m-body" id="mBody"></div>
+</dialog>
+</div>
+<script src="app.js"></script>
+
+</body></html>
